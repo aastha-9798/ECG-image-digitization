@@ -1,0 +1,17 @@
+{
+  "id": "aasthachauhan8979/ecg-eval-classical",
+  "title": "ECG eval classical",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [
+    "aasthachauhan8979/ecgimg-code"
+  ],
+  "competition_sources": [
+    "physionet-ecg-image-digitization"
+  ],
+  "kernel_sources": []
+}

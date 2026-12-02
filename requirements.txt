@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy
+scipy
+pandas
+pyarrow
+opencv-python-headless
+wfdb
+matplotlib
+pytest
+torch
+torchvision
+kaggle
+streamlit
+plotly

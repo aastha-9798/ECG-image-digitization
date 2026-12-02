@@ -1,0 +1,18 @@
+{
+  "id": "aasthachauhan8979/ecg-leakage",
+  "title": "ECG leakage",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "khyeh0719/ptb-xl-dataset",
+    "aasthachauhan8979/ecgimg-code"
+  ],
+  "competition_sources": [
+    "physionet-ecg-image-digitization"
+  ],
+  "kernel_sources": []
+}

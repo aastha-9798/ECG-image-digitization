@@ -1,0 +1,19 @@
+{
+  "id": "aasthachauhan8979/ecg-render",
+  "title": "ECG render",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "khyeh0719/ptb-xl-dataset",
+    "physionet/ecg-image-database",
+    "aasthachauhan8979/ecgimg-code"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "aasthachauhan8979/ecg-leakage"
+  ]
+}

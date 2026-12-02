@@ -1,0 +1,17 @@
+{
+  "id": "aasthachauhan8979/ecg-train",
+  "title": "ECG train",
+  "code_file": "job.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "aasthachauhan8979/ecgimg-code"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "aasthachauhan8979/ecg-render"
+  ]
+}

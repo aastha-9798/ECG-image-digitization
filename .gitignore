@@ -1,0 +1,12 @@
+.venv/
+data/
+outputs/
+models/
+*.pt
+__pycache__/
+.pytest_cache/
+.superpowers/
+kaggle/**/output/
+.claude/
+.streamlit/secrets.toml
+*.npy
